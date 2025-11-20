@@ -1,0 +1,42 @@
+<head>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+h2 {
+  color: #FF530D;
+  font-size: 20px;
+  font-family: Helvetica;
+}
+
+
+
+body {
+  color: rgb(10, 10, 10);     /* Text color */
+  background-color: #DFDDDF;  /* Background color */
+  background-image: url(images/background.jpg);
+  font-family: Times, serif;
+   font-size: 30px;
+  line-height: 1.8;
+  letter-spacing: 1px;
+  text-align: justify;
+  text-decoration: none;
+  font-weight: normal;
+  font-weight: 300;
+
+}
+
+h1, h2, h3 {
+  font-family: "Helvetica", sans-serif; /* if all headers use Helvetica */
+}
+
+a {
+  color: yellow;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+a:hover {
+  color: yellow;
+  text-decoration: none;
+}
+
+
